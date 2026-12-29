@@ -4,6 +4,8 @@ Data Structures and Algorithms practice for the OpsDesk internship. Each week's 
 
 ## How to compile and run
 
+You need a Java JDK. The programs were checked with Java 21.
+
 **Compile a week** (from the project root):
 
 ```
